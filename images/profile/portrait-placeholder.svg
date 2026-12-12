@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Portrait placeholder for Chironjit Das Swassa">
+  <rect width="480" height="600" fill="#15151C"/>
+  <rect x="16" y="16" width="448" height="568" rx="12" fill="none" stroke="#26262F" stroke-width="1.5"/>
+  <line x1="240" y1="16" x2="240" y2="584" stroke="#26262F" stroke-width="1" stroke-dasharray="4 6"/>
+  <line x1="16" y1="300" x2="464" y2="300" stroke="#26262F" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="240" cy="245" r="78" fill="#0C0C10" stroke="#8B6BFF" stroke-width="2"/>
+  <text x="240" y="261" text-anchor="middle" fill="#F2F1EC" font-family="sans-serif" font-size="42" font-weight="700" letter-spacing="3">CDS</text>
+  <text x="240" y="380" text-anchor="middle" fill="#F2F1EC" font-family="sans-serif" font-size="18" font-weight="600">Chironjit Das Swassa</text>
+  <text x="240" y="408" text-anchor="middle" fill="#8F8F9C" font-family="monospace" font-size="13">REPLACE: images/profile/portrait.jpg</text>
+</svg>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motion Graphics — Chironjit Das Swassa (CDS)</title>
+  <meta name="description" content="Motion graphics portfolio of Chironjit Das Swassa: kinetic typography, logo animation, UI explainers, broadcast lower-thirds, and title sequences in After Effects.">
+  <meta property="og:title" content="Motion Graphics — Chironjit Das Swassa">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="motion">
+
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="timecode-label">
+          <span class="timecode-label__tc">TRACK V2</span>
+          <span>AFTER EFFECTS · ILLUSTRATOR</span>
+        </div>
+        <h1>Motion Graphics</h1>
+        <p class="muted" style="margin-bottom:2rem;">Kinetic typography, logo stings, UI walkthroughs, broadcast packages, and title sequences animated in After Effects.</p>
+
+        <div class="filter-bar">
+          <div class="chip-group" id="filter-chips" role="group" aria-label="Filter motion graphics by category"></div>
+          <div>
+            <label for="work-search" class="sr-only">Search motion graphics</label>
+            <input type="search" id="work-search" class="search-input" placeholder="Search title, tool, or year...">
+          </div>
+        </div>
+
+        <div class="result-count" id="work-count" aria-live="polite"></div>
+        <div class="grid grid-3" id="work-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

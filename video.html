@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Editing — Chironjit Das Swassa (CDS)</title>
+  <meta name="description" content="Video editing portfolio of Chironjit Das Swassa: commercials, documentaries, YouTube essays, music videos, and short-form reels cut in Premiere Pro and After Effects.">
+  <meta property="og:title" content="Video Editing — Chironjit Das Swassa">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="video">
+
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="timecode-label">
+          <span class="timecode-label__tc">TRACK V1</span>
+          <span>PREMIERE PRO · AFTER EFFECTS</span>
+        </div>
+        <h1>Video Editing</h1>
+        <p class="muted" style="margin-bottom:2rem;">Commercial spots, mini-documentaries, YouTube essays, and short-form edits built around pacing, sound, and story.</p>
+
+        <div class="filter-bar">
+          <div class="chip-group" id="filter-chips" role="group" aria-label="Filter video edits by category"></div>
+          <div>
+            <label for="work-search" class="sr-only">Search video edits</label>
+            <input type="search" id="work-search" class="search-input" placeholder="Search title, tool, or year...">
+          </div>
+        </div>
+
+        <div class="result-count" id="work-count" aria-live="polite"></div>
+        <div class="grid grid-3" id="work-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

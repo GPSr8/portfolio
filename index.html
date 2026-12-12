@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chironjit Das Swassa — Video Editor | Motion Graphics | Graphic Design | 3D</title>
+  <meta name="description" content="Portfolio of Chironjit Das Swassa, a video editor and Multimedia and Creative Technology student in Dhaka, specializing in Premiere Pro and After Effects.">
+  <meta property="og:title" content="Chironjit Das Swassa — Video Editor & Motion Designer">
+  <meta property="og:description" content="I cut footage into stories that keep people watching.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <!-- Optional Three.js wireframe background (remove this single line to disable) -->
+  <script src="js/hero-wireframe.js" defer></script>
+</head>
+<body data-page="home">
+
+  <div id="site-header"></div>
+
+  <!-- Scroll-Following Red Playhead (Home Only) -->
+  <div class="scroll-playhead-bar" aria-hidden="true">
+    <div class="scroll-playhead-bar__ruler">
+      <div class="scroll-playhead-marker" id="scroll-playhead-marker">
+        <span class="scroll-playhead-cap"></span>
+        <span class="scroll-playhead-line"></span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-playhead-tc" id="scroll-playhead-tc" aria-hidden="true">00:00:00:00</div>
+
+  <main id="main-content">
+    <!-- 00:00:00:00 HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <canvas class="hero__canvas" id="hero-wireframe-canvas" aria-hidden="true"></canvas>
+      <div class="container hero__grid">
+        <div>
+          <div class="timecode-label">
+            <span class="timecode-label__tc">00:00:00:00</span>
+            <span>DHAKA, BANGLADESH</span>
+          </div>
+          <p class="hero__subtitle">Video Editor | Motion Graphics | Graphic Design | 3D</p>
+          <h1 id="hero-heading">Chironjit Das Swassa</h1>
+          <p class="hero__pitch">I cut footage into stories that keep people watching.</p>
+          <div class="btn-group">
+            <a id="watch-showreel-btn" href="video.html" class="btn btn--primary">Watch Showreel</a>
+            <a href="#work-categories" class="btn btn--secondary">See My Work</a>
+          </div>
+        </div>
+
+        <!-- Looping Editing Timeline Visual -->
+        <div class="timeline-stage" aria-label="Looping video editing timeline preview">
+          <div class="timeline-stage__top">
+            <span>SEQ_01 // SHOWREEL_MASTER</span>
+            <span>24.00 FPS · 1920x1080</span>
+          </div>
+          <div class="timeline-tracks">
+            <div class="timeline-stage__playhead" aria-hidden="true"></div>
+
+            <div class="track-row">
+              <span class="track-row__label">V2</span>
+              <div class="track-lane">
+                <div class="track-clip" style="width:28%;">TITLE_IN</div>
+                <div class="track-clip track-clip--muted" style="width:18%;">FX_GLOW</div>
+                <div class="track-clip" style="width:42%;">LOWER_THIRD_AE</div>
+              </div>
+            </div>
+
+            <div class="track-row">
+              <span class="track-row__label">V1</span>
+              <div class="track-lane">
+                <div class="track-clip" style="width:22%;">A001_HOOK</div>
+                <div class="track-clip" style="width:34%;">A004_CUT_PACE</div>
+                <div class="track-clip" style="width:24%;">B002_COLOR</div>
+                <div class="track-clip" style="width:20%;">OUTRO</div>
+              </div>
+            </div>
+
+            <div class="track-row">
+              <span class="track-row__label">A1</span>
+              <div class="track-lane">
+                <div class="track-clip track-clip--muted" style="width:46%;">DIALOGUE_CLEAN_EQ</div>
+                <div class="track-clip track-clip--muted" style="width:52%;">SFX_RISER_WHOOSH</div>
+              </div>
+            </div>
+
+            <div class="track-row">
+              <span class="track-row__label">A2</span>
+              <div class="track-lane">
+                <div class="track-clip" style="width:100%;">SCORE_BEAT_SYNC_MASTER.WAV</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:00:05:12 MY SPECIALITY -->
+    <section class="section" aria-labelledby="speciality-heading">
+      <div class="container">
+        <div class="timecode-label">
+          <span class="timecode-label__tc">00:00:05:12</span>
+          <span>PRIMARY FOCUS</span>
+        </div>
+        <div class="speciality-panel">
+          <div>
+            <h2 id="speciality-heading">My Speciality</h2>
+            <p style="font-size:1.1rem;color:var(--text);">
+              My core craft lives inside <strong>Premiere Pro</strong> and <strong>After Effects</strong> — shaping raw footage into rhythmically tight stories with clean motion graphics, layered sound design, and intentional color.
+            </p>
+            <p class="muted">
+              Every cut is built to hold attention from the first frame to the last, whether it is a commercial spot, a documentary piece, a YouTube essay, or a kinetic motion sequence.
+            </p>
+          </div>
+          <div style="display:grid;gap:0.85rem;">
+            <div class="tool-tile tool-tile--primary">
+              <span class="tool-tile__code">Pr</span>
+              <span class="tool-tile__name">Premiere Pro</span>
+              <span class="tool-tile__role">Story structure, pacing, J/L cuts, audio mix &amp; Lumetri color</span>
+            </div>
+            <div class="tool-tile tool-tile--primary">
+              <span class="tool-tile__code">Ae</span>
+              <span class="tool-tile__name">After Effects</span>
+              <span class="tool-tile__role">Kinetic typography, logo animation, UI motion &amp; compositing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:00:18:04 FOUR CATEGORY CARDS (Video Editing First & Biggest) -->
+    <section class="section" id="work-categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="timecode-label">
+              <span class="timecode-label__tc">00:00:18:04</span>
+              <span>DISCIPLINES</span>
+            </div>
+            <h2 id="categories-heading">Browse Work by Track</h2>
+          </div>
+        </div>
+
+        <div class="category-bento">
+          <a href="video.html" class="category-card category-card--primary">
+            <div>
+              <span class="tag" style="margin-bottom:0.75rem;">TRACK V1 · SPECIALITY</span>
+              <h3 style="font-size:clamp(1.5rem,2.8vw,2rem);">Video Editing</h3>
+              <p class="muted">Commercial cuts, mini-documentaries, YouTube essays, music videos, event aftermovies, and retention-focused short-form reels cut in Premiere Pro and After Effects.</p>
+              <span class="category-card__arrow">OPEN VIDEO EDITING &rarr;</span>
+            </div>
+            <div class="clip-card__media" style="border-radius:var(--radius-sm);border:1px solid var(--border);">
+              <img src="images/video/video-01.svg" alt="Video Editing track preview" width="800" height="450" loading="lazy">
+            </div>
+          </a>
+
+          <a href="motion.html" class="category-card clip-card--motion">
+            <span class="tag">TRACK V2</span>
+            <h3>Motion Graphics</h3>
+            <p class="muted">Kinetic typography, logo reveals, UI explainers, broadcast lower-thirds, and title sequences in After Effects.</p>
+            <span class="category-card__arrow">OPEN MOTION &rarr;</span>
+          </a>
+
+          <a href="graphics.html" class="category-card clip-card--graphics">
+            <span class="tag">TRACK G1</span>
+            <h3>Graphic Design</h3>
+            <p class="muted">Posters, high-CTR thumbnails, brand identity kits, and social layouts built in Photoshop and Illustrator.</p>
+            <span class="category-card__arrow">OPEN GRAPHICS &rarr;</span>
+          </a>
+
+          <a href="3d.html" class="category-card clip-card--3d">
+            <span class="tag">TRACK 3D</span>
+            <h3>3D</h3>
+            <p class="muted">Hard-surface models, lighting studies, product renders, and stylized environments in 3ds Max and Maya.</p>
+            <span class="category-card__arrow">OPEN 3D &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:00:36:18 FEATURED WORK (3 ITEMS) -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="timecode-label">
+              <span class="timecode-label__tc">00:00:36:18</span>
+              <span>SELECTED CUTS</span>
+            </div>
+            <h2 id="featured-heading">Featured Work</h2>
+          </div>
+          <div class="btn-group">
+            <a href="video.html" class="btn btn--secondary btn--sm">All Videos</a>
+            <a href="motion.html" class="btn btn--secondary btn--sm">All Motion</a>
+          </div>
+        </div>
+
+        <div class="grid grid-3" id="home-featured-grid"></div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:00:54:06 SOFTWARE TILES (No logos, no percentage bars) -->
+    <section class="section" aria-labelledby="tools-heading">
+      <div class="container">
+        <div class="timecode-label">
+          <span class="timecode-label__tc">00:00:54:06</span>
+          <span>TOOLKIT</span>
+        </div>
+        <h2 id="tools-heading">Software &amp; Workflow</h2>
+
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.8rem;text-transform:uppercase;margin-bottom:0.85rem;">Speciality</p>
+        <div class="tools-primary-grid">
+          <div class="tool-tile tool-tile--primary">
+            <span class="tool-tile__code">Pr</span>
+            <span class="tool-tile__name">Premiere Pro</span>
+            <span class="tool-tile__role">Primary NLE for narrative, commercial, and YouTube editing</span>
+          </div>
+          <div class="tool-tile tool-tile--primary">
+            <span class="tool-tile__code">Ae</span>
+            <span class="tool-tile__name">After Effects</span>
+            <span class="tool-tile__role">Motion graphics, kinetic type, titles, and visual polish</span>
+          </div>
+        </div>
+
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.8rem;text-transform:uppercase;margin-bottom:0.85rem;">Also work with</p>
+        <div class="tools-secondary-grid">
+          <div class="tool-tile tool-tile--secondary">
+            <span class="tool-tile__code">Ps</span>
+            <span class="tool-tile__name">Photoshop</span>
+            <span class="tool-tile__role">Thumbnails, key art &amp; retouching</span>
+          </div>
+          <div class="tool-tile tool-tile--secondary">
+            <span class="tool-tile__code">Ai</span>
+            <span class="tool-tile__name">Illustrator</span>
+            <span class="tool-tile__role">Vector assets, logos &amp; layouts</span>
+          </div>
+          <div class="tool-tile tool-tile--secondary">
+            <span class="tool-tile__code">3ds</span>
+            <span class="tool-tile__name">3ds Max</span>
+            <span class="tool-tile__role">Hard-surface &amp; product renders</span>
+          </div>
+          <div class="tool-tile tool-tile--secondary">
+            <span class="tool-tile__code">Ma</span>
+            <span class="tool-tile__name">Maya</span>
+            <span class="tool-tile__role">3D modeling, lookdev &amp; scenes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:01:12:00 ABOUT (Verbatim Bio + Portrait Placeholder, No Invented Stats) -->
+    <section class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="portrait-frame">
+            <img src="images/profile/portrait-placeholder.svg" alt="Portrait placeholder for Chironjit Das Swassa" width="480" height="600" loading="lazy">
+          </div>
+          <div>
+            <div class="timecode-label">
+              <span class="timecode-label__tc">00:01:12:00</span>
+              <span>ABOUT</span>
+            </div>
+            <h2 id="about-heading">Behind the Timeline</h2>
+            <p style="font-size:1.08rem;">
+              I'm Chironjit Das Swassa, a video editor and Multimedia and Creative Technology student at Daffodil International University, Dhaka. I specialize in Premiere Pro and After Effects, turning raw footage into clean, well-paced stories with motion, sound, and color that hold attention. Alongside editing, I design graphics and build 3D work with Photoshop, Illustrator, 3ds Max, and Maya.
+            </p>
+            <div class="btn-group" style="margin-top:1.5rem;">
+              <a href="contact.html" class="btn btn--primary">Get in Touch</a>
+              <a href="https://www.instagram.com/puredesign23/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">Instagram @puredesign23</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="ruler-divider" aria-hidden="true"></div></div>
+
+    <!-- 00:01:28:12 CONTACT STRIP -->
+    <section class="section" aria-labelledby="contact-strip-heading">
+      <div class="container">
+        <div class="contact-strip">
+          <div>
+            <div class="timecode-label">
+              <span class="timecode-label__tc">00:01:28:12</span>
+              <span>OUTRO // CONTACT</span>
+            </div>
+            <h2 id="contact-strip-heading" style="margin-bottom:0.35rem;">Have footage ready to cut?</h2>
+            <p class="muted" style="margin:0;">Reach out directly via email, phone, WhatsApp, or Instagram.</p>
+            <span class="copy-feedback" id="home-copy-feedback" aria-live="polite"></span>
+          </div>
+          <div class="btn-group">
+            <a href="mailto:chrnjtds23@gmail.com" class="btn btn--primary">chrnjtds23@gmail.com</a>
+            <button type="button" class="btn btn--secondary" data-copy-email data-feedback-id="home-copy-feedback">Copy email</button>
+            <a href="https://wa.me/8801751924229" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">WhatsApp</a>
+            <a href="tel:+8801751924229" class="btn btn--ghost">01751924229</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

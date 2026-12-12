@@ -1,0 +1,8 @@
+CHIRONJIT DAS SWASSA (CDS)
+Video Editor | Motion Graphics | Graphic Design | 3D
+Dhaka, Bangladesh
+Email: chrnjtds23@gmail.com | Phone: 01751924229 | Instagram: @puredesign23
+
+PLACEHOLDER CV FILE
+Replace this file with your real PDF (for example: docs/chironjit-das-swassa-cv.pdf)
+and update `cvPath` in js/data.js and the Download CV link in contact.html.

@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Sample Video Edit 04">
+  <rect width="800" height="450" fill="#15151C"/>
+  <rect x="0" y="0" width="8" height="450" fill="#8B6BFF"/>
+  <g stroke="#26262F" stroke-width="1">
+    <line x1="0" y1="112" x2="800" y2="112"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="338" x2="800" y2="338"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  <rect x="28" y="24" width="136" height="28" rx="4" fill="#0C0C10" stroke="#26262F"/>
+  <text x="40" y="43" fill="#8F8F9C" font-family="monospace" font-size="13">00:04:12:08</text>
+  <text x="32" y="252" fill="#8B6BFF" font-family="sans-serif" font-size="15" font-weight="700" letter-spacing="2">VIDEO EDITING</text>
+  <text x="32" y="297" fill="#F2F1EC" font-family="sans-serif" font-size="26" font-weight="700">Sample Video Edit 04</text>
+  <text x="32" y="342" fill="#8F8F9C" font-family="monospace" font-size="13">SAMPLE PLACEHOLDER - REPLACE WITH PROJECT STILL</text>
+  <rect x="32" y="408" width="736" height="6" rx="3" fill="#26262F"/>
+  <rect x="32" y="408" width="280" height="6" rx="3" fill="#8B6BFF"/>
+</svg>

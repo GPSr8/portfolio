@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design — Chironjit Das Swassa (CDS)</title>
+  <meta name="description" content="Graphic design gallery of Chironjit Das Swassa: posters, YouTube thumbnails, brand identity kits, and social layouts created in Photoshop and Illustrator.">
+  <meta property="og:title" content="Graphic Design — Chironjit Das Swassa">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="graphics">
+
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="timecode-label">
+          <span class="timecode-label__tc">TRACK G1</span>
+          <span>PHOTOSHOP · ILLUSTRATOR</span>
+        </div>
+        <h1>Graphic Design</h1>
+        <p class="muted" style="margin-bottom:2rem;">Posters, thumbnails, brand systems, and social layouts. Select any piece to inspect full-size in the lightbox.</p>
+
+        <div class="filter-bar">
+          <div class="chip-group" id="gallery-chips" role="group" aria-label="Filter graphic design by category"></div>
+          <div>
+            <label for="gallery-search" class="sr-only">Search graphic design</label>
+            <input type="search" id="gallery-search" class="search-input" placeholder="Search title or tool...">
+          </div>
+        </div>
+
+        <div class="result-count" id="gallery-count" aria-live="polite"></div>
+        <div class="grid grid-3" id="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Lightbox Modal (Keyboard + Swipe) -->
+  <div class="modal-backdrop" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="timecode-label" id="lb-meta" style="margin-bottom:0.2rem;"></span>
+          <h2 id="lb-title" style="margin:0;font-size:1.25rem;">Artwork</h2>
+        </div>
+        <button type="button" class="btn btn--secondary btn--sm" id="lb-close">Close</button>
+      </div>
+      <figure class="lightbox-figure">
+        <img id="lb-img" src="" alt="">
+        <figcaption>
+          <p id="lb-caption" style="margin-bottom:0.4rem;"></p>
+          <p id="lb-notes" class="muted" style="font-size:0.88rem;" hidden></p>
+        </figcaption>
+      </figure>
+      <div class="lightbox-nav">
+        <div class="btn-group">
+          <button type="button" class="btn btn--secondary btn--sm" id="lb-prev">&larr; Previous</button>
+          <button type="button" class="btn btn--secondary btn--sm" id="lb-next">Next &rarr;</button>
+          <span id="lb-counter" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--muted);"></span>
+        </div>
+        <a id="lb-drive" class="btn btn--primary btn--sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Open on Google Drive</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+</body>
+</html>
